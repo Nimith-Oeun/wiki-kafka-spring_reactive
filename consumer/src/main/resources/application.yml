@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+    application:
+      name: consumer-service
+
+    kafka:
+      consumer:
+        bootstrap-servers: localhost:9092
+        group-id: wikiGroup
+        auto-offset-reset: earliest
+        key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+        value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
